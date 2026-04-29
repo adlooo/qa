@@ -1,0 +1,170 @@
+body {
+
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url('https://tse2.mm.bing.net/th/id/OIP.Nc9-fb11u2xfwajEJ3lQcQHaEP?w=626&h=358&rs=1&pid=ImgDetMain&o=7&rm=3') no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+}
+
+.hero {
+  height: 20vh;
+  width: 100%;
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url('https://img.freepik.com/vector-premium/fondo-negro-elegante-ribete-dorado-ilustracion-vector-abstracto-moderno-concepto-creativo_29865-4062.jpg?w=740') no-repeat center center/cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  margin-left: 50px;
+}
+
+.logo {
+  border: 2px solid white;
+  padding: 5px 15px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+}
+
+.nav-links li {
+  margin-left: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 13px;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffaa00;
+}
+
+.hero-content {
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+.sub-title {
+  font-family: 'Cursive', serif;
+  font-size: 48px;
+  color: #f39c12;
+  display: block;
+  margin-bottom: -20px;
+}
+
+.hero-content h1 {
+  font-size: 60px;
+  letter-spacing: 5px;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 16px;
+  opacity: 0.8;
+}
+
+.registration-card {
+  background: rgb(255, 255, 255);
+  padding: 40px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10%;
+}
+
+h2 {
+  margin-bottom: 5px;
+  font-weight: normal;
+}
+
+p {
+  color: #ffffff;
+  margin-bottom: 30px;
+}
+
+.input-group {
+  margin-bottom: 25px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #333;
+  padding: 10px 0;
+  outline: none;
+  font-size: 16px;
+}
+
+.checkbox-group {
+  text-align: left;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #4a4a4a;
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.submit-btn:hover {
+  background-color: #333;
+}
+
+footer {
+   display: flex;
+   background-color: black;
+   color: #ffffff;
+   align-items: center;
+   justify-content: space-between;
+   padding: 50px;
+   padding-left: 70px ;
+   padding-right: 70px;
+
+  gap: 40px;
+  
+}
+
+.logo {
+  border: 2px solid white;
+  padding: 5px 15px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  
+}
+
+.dostavka a{
+  color: #e1c4c4;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
